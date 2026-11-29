@@ -1,0 +1,4 @@
+name = crosscursors
+description = Custom SVG hyprcursor theme
+version = 1.0
+cursors_directory = hyprcursors
